@@ -1,0 +1,252 @@
+
+/* =====================================
+   SUPPORT TICKET CLASSIFIER
+   Premium AI Dashboard Theme
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #294F4C;
+    --secondary: #456D67;
+    --accent: #79AFA0;
+    --mint: #C0DCD2;
+    --background: #E8F0EC;
+    --white: #FFFFFF;
+    --heading: #203B39;
+    --text: #647873;
+    --border: #DCE8E2;
+}
+
+/* Main application */
+
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #E8F0EC 0%,
+        #F5F8F6 50%,
+        #E2EEE8 100%
+    );
+
+    font-family: 'Inter', sans-serif;
+}
+
+/* Main content */
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1250px;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #294F4C,
+        #203B39
+    );
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: rgba(255,255,255,0.2);
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    color: var(--heading) !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.5px;
+}
+
+/* Paragraphs */
+
+p, label {
+    color: var(--text);
+}
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background: rgba(255,255,255,0.85);
+    padding: 22px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    box-shadow: 0 6px 20px rgba(41,79,76,0.06);
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(41,79,76,0.12);
+}
+
+/* Buttons */
+
+.stButton > button {
+    background: linear-gradient(
+        135deg,
+        #294F4C,
+        #456D67
+    );
+
+    color: white !important;
+    border: none;
+    border-radius: 12px;
+    padding: 0.65rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    background: #79AFA0;
+    color: #203B39 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(41,79,76,0.2);
+}
+
+/* Text area and input */
+
+.stTextArea textarea,
+.stTextInput input {
+    background: #FFFFFF !important;
+    border: 1px solid #DCE8E2 !important;
+    border-radius: 12px !important;
+    color: #203B39 !important;
+}
+
+.stTextArea textarea:focus,
+.stTextInput input:focus {
+    border: 1px solid #79AFA0 !important;
+    box-shadow: 0 0 0 2px rgba(121,175,160,0.15);
+}
+
+/* Select box */
+
+[data-testid="stSelectbox"] {
+    border-radius: 12px;
+}
+
+/* Containers */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: rgba(255,255,255,0.75);
+    border-radius: 18px;
+    border: 1px solid var(--border);
+}
+
+/* Dataframes */
+
+[data-testid="stDataFrame"] {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* Divider */
+
+hr {
+    border-color: var(--border);
+}
+
+/* Success message */
+
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* Custom dashboard title */
+
+.dashboard-title {
+    font-size: 34px;
+    font-weight: 800;
+    color: #203B39;
+    margin-bottom: 5px;
+}
+
+.dashboard-subtitle {
+    color: #647873;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Custom glass card */
+
+.glass-card {
+    background: rgba(255,255,255,0.75);
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 30px rgba(41,79,76,0.07);
+    backdrop-filter: blur(12px);
+    transition: 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 35px rgba(41,79,76,0.12);
+}
+
+/* Prediction result */
+
+.prediction-result {
+    background: linear-gradient(
+        135deg,
+        #294F4C,
+        #456D67
+    );
+    color: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.prediction-result h2,
+.prediction-result p {
+    color: white !important;
+}
+
+/* Small labels */
+
+.small-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #79AFA0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.main .block-container {
+    animation: fadeIn 0.6s ease;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    .dashboard-title {
+        font-size: 26px;
+    }
+
+    .block-container {
+        padding: 1rem;
+    }
+}

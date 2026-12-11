@@ -1,0 +1,36 @@
+SUPPORT TICKET CLASSIFIER
+FINAL MODEL EVALUATION
+
+Dataset:
+Experimental Tickets Dataset
+
+Total Records:
+8034
+
+Classification Algorithms Tested:
+1. Logistic Regression
+2. Linear SVC
+3. Multinomial Naive Bayes
+
+Model Performance:
+
+Logistic Regression:
+Accuracy: 18.92%
+Weighted F1-score: 18.93%
+
+Linear SVC:
+Accuracy: 19.35%
+Weighted F1-score: 19.34%
+
+Multinomial Naive Bayes:
+Accuracy: 18.42%
+Weighted F1-score: 18.27%
+
+Conclusion:
+All three models achieved low classification
+performance. Dataset quality and possible
+inconsistencies between ticket descriptions
+and category labels may be contributing factors.
+
+Further improvement requires a more reliable,
+correctly labelled training dataset.
